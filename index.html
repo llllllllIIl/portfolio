@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portfolio IT di Ebrima Jobe: progetti GitHub di sviluppo web, desktop, robotica e terminale.">
+<meta name="theme-color" content="#edf3fb">
+<title>Ebrima Jobe | Portfolio IT</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#progetti">Vai ai progetti</a>
+<header class="wrap top">
+ <a href="./" class="brand"><img src="mark.svg" alt="" width="34" height="34"><span>Ebrima Jobe</span></a>
+ <nav aria-label="Navigazione"><a href="#progetti">Progetti</a><a href="#profilo">Profilo</a><a class="nav-gh" href="https://github.com/llllllllIIl">GitHub</a></nav>
+</header>
+<main class="wrap">
+ <section class="hero" aria-labelledby="titolo">
+  <div class="intro">
+   <p class="eyebrow"><span aria-hidden="true"></span> Portfolio IT · Conegliano, TV</p>
+   <h1 id="titolo">Ebrima <em>Jobe.</em></h1>
+   <p class="lead">Sviluppo software junior. Creo app web, strumenti per Windows e progetti di automazione.</p>
+   <div class="actions"><a class="primary" href="#progetti">Esplora i progetti</a><a class="subtle" href="https://github.com/llllllllIIl">Profilo GitHub</a></div>
+  </div>
+  <div class="visual" aria-hidden="true">
+   <svg viewBox="0 0 420 300" fill="none">
+    <defs>
+      <linearGradient id="navy" x1="25" y1="0" x2="390" y2="300" gradientUnits="userSpaceOnUse"><stop stop-color="#122952"/><stop offset="1" stop-color="#1b4b96"/></linearGradient>
+    </defs>
+    <rect width="420" height="300" fill="url(#navy)"/>
+    <circle cx="376" cy="33" r="127" fill="#6ba6ff" fill-opacity=".12"/>
+    <circle cx="18" cy="275" r="122" fill="#91beff" fill-opacity=".12"/>
+    <g font-family="system-ui,sans-serif">
+     <rect x="36" y="38" width="348" height="224" rx="18" fill="#f3f7ff" stroke="#90b9f1"/>
+     <path d="M37 78h346" stroke="#ccdafa"/>
+     <circle cx="55" cy="58" r="3" fill="#426fbb"/><circle cx="68" cy="58" r="3" fill="#82a8dc"/><circle cx="81" cy="58" r="3" fill="#b0c9ed"/>
+     <text x="54" y="114" fill="#12346a" font-size="17" font-weight="750">Sviluppo software</text>
+     <text x="54" y="133" fill="#476286" font-size="12">Progetti personali</text>
+     <rect x="54" y="150" width="99" height="87" rx="10" fill="#e1edff"/>
+     <rect x="160" y="150" width="99" height="87" rx="10" fill="#e1edff"/>
+     <rect x="266" y="150" width="99" height="87" rx="10" fill="#e1edff"/>
+     <g stroke="#225bab" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="70" y="165" width="23" height="18" rx="3"/><path d="M71 170h21"/>
+      <rect x="176" y="165" width="24" height="16" rx="2"/><path d="M188 182v5m-6 0h12"/>
+      <rect x="282" y="166" width="23" height="17" rx="5"/><path d="M293 166v-4m-5 11h.01m10 0h.01"/>
+     </g>
+     <text x="70" y="212" fill="#12346a" font-size="13" font-weight="700">Web</text>
+     <text x="176" y="212" fill="#12346a" font-size="13" font-weight="700">Desktop</text>
+     <text x="282" y="212" fill="#12346a" font-size="13" font-weight="700">Robotica</text>
+    </g>
+   </svg>
+  </div>
+ </section>
+ 
+ <section id="progetti" class="projects" aria-labelledby="titolo-progetti">
+  <div class="section-title"><div><p class="eyebrow">Archivio progetti</p><h2 id="titolo-progetti">Progetti</h2></div><p class="count"><span id="count" aria-live="polite">7</span> progetti</p></div>
+  <p class="section-desc">Apri una scheda per leggere cosa fa il progetto, come è costruito e aprire il codice o la demo.</p>
+  <div id="filters" class="filters" role="group" aria-label="Filtra per categoria" hidden><button type="button" aria-pressed="true" data-filter="all">Tutti</button><button type="button" aria-pressed="false" data-filter="Robotica">Robotica</button><button type="button" aria-pressed="false" data-filter="Desktop">Desktop</button><button type="button" aria-pressed="false" data-filter="Web">Web</button><button type="button" aria-pressed="false" data-filter="Terminale">Terminale</button></div>
+  <div class="list">
+  <details class="project" id="d3-di-yna" data-cat="Robotica">
+  <summary>
+   <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="6" width="16" height="14" rx="5"/><path d="M12 6V3m-4 9h.01m8 0h.01M9 16h6"/></svg></span>
+   <span class="card-copy"><span class="category">Robotica</span><strong>D3 di YNA</strong><span class="brief">Un pannello web per controllare un robot aspirapolvere sulla rete di casa.</span></span>
+   <span class="toggle" aria-hidden="true"></span>
+  </summary>
+  <div class="body">
+   <p class="stack">React · TypeScript · Vite</p><p>Interfaccia per il Neato Botvac D3 Connected, sviluppata a partire dal progetto open source Vacuula. Riunisce in un solo pannello le funzioni quotidiane del robot, da telefono o da PC.</p><h4>Cosa fa</h4><ul><li>Avvio e pausa della pulizia, rientro alla base, cronologia e promemoria di manutenzione.</li><li>Mappa laser della casa con zone di pulizia e linee di esclusione, se supportate dal robot.</li><li>Joystick touch e funzioni audio personalizzate; per queste ultime è richiesta la configurazione audio indicata nel repository.</li></ul><p class="note">Estensione di Vacuula, con crediti e licenza AGPL-3.0 nel repository.</p>
+   <a class="source" href="https://github.com/llllllllIIl/d3-di-yna">Apri il repository su GitHub<span class="sr">: D3 di YNA</span></a>
+  </div>
+ </details>
+<details class="project" id="warframe" data-cat="Desktop">
+  <summary>
+   <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M12 17v4m-4 0h8M7 13l3-3 3 2 4-5"/></svg></span>
+   <span class="card-copy"><span class="category">Desktop</span><strong>warframeCB&amp;S</strong><span class="brief">Un’app Windows per leggere e confrontare le offerte su warframe.market.</span></span>
+   <span class="toggle" aria-hidden="true"></span>
+  </summary>
+  <div class="body">
+   <p class="stack">Electron · React · JavaScript</p><p>Uno strumento indipendente per confrontare i prezzi di Warframe. Identifica le offerte sotto il prezzo di riferimento, calcolato dalla mediana delle richieste di altri venditori comparabili, e aiuta a valutare acquisti e vendite manuali.</p><h4>Cosa fa</h4><ul><li>Filtri per sconto e budget, ricerca per oggetto o venditore e lista di osservazione.</li><li>Grafici delle osservazioni locali e salvataggio dei risultati in CSV.</li><li>Modalità demo con dati simulati, senza chiamate alla rete. L’app prepara lo scambio, ma non lo invia automaticamente.</li></ul><p class="note">Progetto indipendente, non affiliato a Digital Extremes o warframe.market.</p>
+   <a class="source" href="https://github.com/llllllllIIl/warframeCBandS">Apri il repository su GitHub<span class="sr">: warframeCB&amp;S</span></a>
+  </div>
+ </details>
+<details class="project" id="fieldnotes" data-cat="Web">
+  <summary>
+   <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18m-13 4h8m-8 3h5"/></svg></span>
+   <span class="card-copy"><span class="category">Web</span><strong>Fieldnotes</strong><span class="brief">Un blog riservato agli utenti registrati, con dashboard editoriale.</span></span>
+   <span class="toggle" aria-hidden="true"></span>
+  </summary>
+  <div class="body">
+   <p class="stack">FastAPI · Supabase · HTML/CSS/JS</p><p>Applicazione web che separa la lettura degli articoli dalle funzioni di pubblicazione e moderazione. Il backend è in Python con FastAPI, mentre Supabase gestisce autenticazione, database PostgreSQL e file.</p><h4>Cosa fa</h4><ul><li>I lettori accedono, commentano e aggiungono reazioni agli articoli.</li><li>Gli amministratori pubblicano con immagini di copertina e possono fissare o rimuovere commenti.</li><li>Il frontend usa HTML, CSS e JavaScript senza framework.</li></ul><p class="note">Il codice è pubblico; l’accesso al blog è riservato agli utenti autenticati.</p>
+   <a class="source" href="https://github.com/llllllllIIl/fieldnotes-web-app">Apri il repository su GitHub<span class="sr">: Fieldnotes</span></a>
+  </div>
+ </details>
+<details class="project" id="blog-flask" data-cat="Web">
+  <summary>
+   <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18m-13 4h8m-8 3h5"/></svg></span>
+   <span class="card-copy"><span class="category">Web</span><strong>Blog con Flask</strong><span class="brief">Un blog con registrazione e un pannello per scrivere e modificare articoli.</span></span>
+   <span class="toggle" aria-hidden="true"></span>
+  </summary>
+  <div class="body">
+   <p class="stack">Python · Flask · JSON</p><p>Un progetto di pratica basato sulla traccia Personal Blog di roadmap.sh. L’app Flask usa template HTML per le pagine e file JSON per salvare localmente gli articoli.</p><h4>Cosa fa</h4><ul><li>Home con elenco degli articoli e pagina dedicata alla lettura.</li><li>Registrazione e accesso con sessioni Flask.</li><li>Dashboard con creazione e modifica dei contenuti.</li></ul><p class="note">Progetto di esercitazione; il repository contiene il codice sorgente.</p>
+   <a class="source" href="https://github.com/llllllllIIl/blog_con_flask">Apri il repository su GitHub<span class="sr">: Blog con Flask</span></a>
+  </div>
+ </details>
+<details class="project" id="indovina-numero" data-cat="Terminale">
+  <summary>
+   <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3m6 0h4"/></svg></span>
+   <span class="card-copy"><span class="category">Terminale</span><strong>Indovina il numero</strong><span class="brief">Un gioco da terminale con tre difficoltà, cronometro e record personale.</span></span>
+   <span class="toggle" aria-hidden="true"></span>
+  </summary>
+  <div class="body">
+   <p class="stack">Python</p><p>Il programma estrae un numero da 1 a 100. A ogni tentativo indica se il numero segreto è più alto o più basso e, a fine partita, consente di ricominciare.</p><h4>Cosa fa</h4><ul><li>Tre livelli con 10, 5 o 3 tentativi.</li><li>Gestione degli input non validi e misurazione del tempo di gioco.</li><li>Record personale durante la sessione, senza usare un database.</li></ul><p class="note">Esercizio ispirato al progetto Number Guessing Game di roadmap.sh.</p>
+   <a class="source" href="https://github.com/llllllllIIl/number-guessing.py-Number-Guessing-Game-roadmapsh-">Apri il repository su GitHub<span class="sr">: Indovina il numero</span></a>
+  </div>
+ </details>
+<details class="project" id="tracciatore-spese" data-cat="Terminale">
+  <summary>
+   <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3m6 0h4"/></svg></span>
+   <span class="card-copy"><span class="category">Terminale</span><strong>Tracciatore di spese</strong><span class="brief">Un esercizio da terminale ispirato all’Expense Tracker di roadmap.sh.</span></span>
+   <span class="toggle" aria-hidden="true"></span>
+  </summary>
+  <div class="body">
+   <p class="stack">PowerShell / CMD</p><p>Il progetto nasce come tracciatore di spese in italiano pensato per il terminale di Windows. Il repository pubblico descrive l’idea e rimanda alla traccia originale.</p><h4>Cosa fa</h4><ul><li>La documentazione indica PowerShell e Prompt dei comandi come ambienti d’uso.</li></ul><p class="note">Il repository contiene solo il README: il sorgente non è pubblicato, quindi le funzionalità non sono verificabili.</p>
+   <a class="source" href="https://github.com/llllllllIIl/tracciatore-di-spese-italiano-powershel-o-cmd-6h-">Apri il repository su GitHub<span class="sr">: Tracciatore di spese</span></a>
+  </div>
+ </details>
+<details class="project" id="ecocentri" data-cat="Web">
+  <summary>
+   <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18m-13 4h8m-8 3h5"/></svg></span>
+   <span class="card-copy"><span class="category">Web</span><strong>Ecocentri</strong><span class="brief">Guida dimostrativa per sapere dove, quando e cosa conferire.</span></span>
+   <span class="toggle" aria-hidden="true"></span>
+  </summary>
+  <div class="body">
+   <p class="stack">Python · Flask · SQLite</p><p>Demo indipendente e non ufficiale per consultare le regole di conferimento dei materiali e trovare il centro del proprio comune.</p><h4>Cosa fa</h4><ul><li>Ricerca per materiale con sinonimi e filtri, schede con cosa si può e non si può conferire.</li><li>Elenco dei centri con indirizzi, orari e stato di apertura.</li><li>Sezione operatore per pubblicare schede e moderare domande.</li></ul><p class="note">Demo non ufficiale, non affiliata al gestore degli ecocentri.</p>
+   <a class="source" href="https://savno-ecocentri.onrender.com/">Apri la demo pubblica<span class="sr">: Ecocentri</span></a>
+  </div>
+ </details>
+  </div>
+ </section>
+ <section id="profilo" class="about" aria-labelledby="titolo-profilo">
+  <div><p class="eyebrow">Esperienza</p><h2 id="titolo-profilo">Dal PCTO ai progetti personali</h2></div>
+  <div><p>Durante il PCTO da Hyperwear Solution a Conegliano ho realizzato mini-progetti in HTML e Python e lavorato su correzioni lato front-end e back-end. Nei progetti personali ho sperimentato interfacce web, API e applicazioni desktop.</p><a class="source" href="https://github.com/llllllllIIl">Vedi il mio profilo GitHub</a></div>
+ </section>
+</main>
+<footer class="wrap foot"><span>Ebrima Jobe · Portfolio IT</span><a href="#titolo">Torna all’inizio</a></footer>
+</body>
+</html>
