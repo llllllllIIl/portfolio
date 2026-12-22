@@ -3,146 +3,230 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Portfolio IT di Ebrima Jobe: progetti GitHub di sviluppo web, desktop, robotica e terminale.">
-<meta name="theme-color" content="#edf3fb">
-<title>Ebrima Jobe | Portfolio IT</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Ebrima Jobe, sviluppatore junior a Conegliano</title>
+<meta name="description" content="Perito informatico di Conegliano, cerco il primo posto da sviluppatore. App web, programmi Windows e un'app iPhone: qui li smonto pezzo per pezzo.">
+<meta name="theme-color" content="#ffb700">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Ebrima Jobe, sviluppatore junior a Conegliano">
+<meta property="og:description" content="App web, programmi Windows e un'app iPhone, smontati pezzo per pezzo.">
+<meta property="og:url" content="https://lllllllliil.github.io/portfolio/">
+<meta property="og:image" content="https://lllllllliil.github.io/portfolio/img/anteprima.jpg">
+<link rel="canonical" href="https://lllllllliil.github.io/portfolio/">
 <link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preload" href="font/anybody-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="font/atkinson-hyperlegible-next-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
-<script src="app.js" defer></script>
+<script src="app.js" type="module"></script>
 </head>
 <body>
 <a class="skip" href="#progetti">Vai ai progetti</a>
-<header class="wrap top">
- <a href="./" class="brand"><img src="mark.svg" alt="" width="34" height="34"><span>Ebrima Jobe</span></a>
- <nav aria-label="Navigazione"><a href="#progetti">Progetti</a><a href="#profilo">Profilo</a><a class="nav-gh" href="https://github.com/llllllllIIl">GitHub</a></nav>
-</header>
-<main class="wrap">
- <section class="hero" aria-labelledby="titolo">
-  <div class="intro">
-   <p class="eyebrow"><span aria-hidden="true"></span> Portfolio IT · Conegliano, TV</p>
-   <h1 id="titolo">Ebrima <em>Jobe.</em></h1>
-   <p class="lead">Sviluppo software junior. Creo app web, strumenti per Windows e progetti di automazione.</p>
-   <div class="actions"><a class="primary" href="#progetti">Esplora i progetti</a><a class="subtle" href="https://github.com/llllllllIIl">Profilo GitHub</a></div>
+
+<canvas id="macchina" aria-hidden="true"></canvas>
+
+<div class="hero scena" data-scena="apertura" data-lato="1" data-lampade="148">
+  <header class="top wrap">
+    <a class="brand" href="./">Ebrima Jobe</a>
+    <nav aria-label="Sezioni">
+      <a href="#progetti">Progetti</a>
+      <a href="#percorso">Percorso</a>
+      <a href="#contatti">Contatti</a>
+    </nav>
+  </header>
+
+  <div class="hero-grid wrap">
+    <div class="hero-copy">
+      <h1><span>Smonto le cose</span> <span>per capire come</span> <span>funzionano.</span></h1>
+      <p class="lead">Sono Ebrima, perito informatico di Conegliano. Costruisco app web, programmi Windows e strumenti che risolvono problemi pratici. Cerco il primo posto da sviluppatore, da gennaio 2027.</p>
+      <div class="actions">
+        <a class="btn solid" href="mailto:ebr83027@gmail.com?subject=Colloquio%20sviluppatore%20junior">Scrivimi</a>
+        <a class="btn line" href="#progetti">Guarda i progetti</a>
+      </div>
+    </div>
+    <div class="posto">
+      <img src="img/macchina.webp" width="1000" height="824
+" alt="Un computer inventato, bianco, con il nome Ebrima Jobe sullo schermo.">
+      <div class="slider" hidden>
+        <label for="apri">Smonta la macchina</label>
+        <input id="apri" type="range" min="0" max="100" value="0">
+      </div>
+    </div>
   </div>
-  <div class="visual" aria-hidden="true">
-   <svg viewBox="0 0 420 300" fill="none">
-    <defs>
-      <linearGradient id="navy" x1="25" y1="0" x2="390" y2="300" gradientUnits="userSpaceOnUse"><stop stop-color="#122952"/><stop offset="1" stop-color="#1b4b96"/></linearGradient>
-    </defs>
-    <rect width="420" height="300" fill="url(#navy)"/>
-    <circle cx="376" cy="33" r="127" fill="#6ba6ff" fill-opacity=".12"/>
-    <circle cx="18" cy="275" r="122" fill="#91beff" fill-opacity=".12"/>
-    <g font-family="system-ui,sans-serif">
-     <rect x="36" y="38" width="348" height="224" rx="18" fill="#f3f7ff" stroke="#90b9f1"/>
-     <path d="M37 78h346" stroke="#ccdafa"/>
-     <circle cx="55" cy="58" r="3" fill="#426fbb"/><circle cx="68" cy="58" r="3" fill="#82a8dc"/><circle cx="81" cy="58" r="3" fill="#b0c9ed"/>
-     <text x="54" y="114" fill="#12346a" font-size="17" font-weight="750">Sviluppo software</text>
-     <text x="54" y="133" fill="#476286" font-size="12">Progetti personali</text>
-     <rect x="54" y="150" width="99" height="87" rx="10" fill="#e1edff"/>
-     <rect x="160" y="150" width="99" height="87" rx="10" fill="#e1edff"/>
-     <rect x="266" y="150" width="99" height="87" rx="10" fill="#e1edff"/>
-     <g stroke="#225bab" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-      <rect x="70" y="165" width="23" height="18" rx="3"/><path d="M71 170h21"/>
-      <rect x="176" y="165" width="24" height="16" rx="2"/><path d="M188 182v5m-6 0h12"/>
-      <rect x="282" y="166" width="23" height="17" rx="5"/><path d="M293 166v-4m-5 11h.01m10 0h.01"/>
-     </g>
-     <text x="70" y="212" fill="#12346a" font-size="13" font-weight="700">Web</text>
-     <text x="176" y="212" fill="#12346a" font-size="13" font-weight="700">Desktop</text>
-     <text x="282" y="212" fill="#12346a" font-size="13" font-weight="700">Robotica</text>
-    </g>
-   </svg>
-  </div>
- </section>
- 
- <section id="progetti" class="projects" aria-labelledby="titolo-progetti">
-  <div class="section-title"><div><p class="eyebrow">Archivio progetti</p><h2 id="titolo-progetti">Progetti</h2></div><p class="count"><span id="count" aria-live="polite">7</span> progetti</p></div>
-  <p class="section-desc">Apri una scheda per leggere cosa fa il progetto, come è costruito e aprire il codice o la demo.</p>
-  <div id="filters" class="filters" role="group" aria-label="Filtra per categoria" hidden><button type="button" aria-pressed="true" data-filter="all">Tutti</button><button type="button" aria-pressed="false" data-filter="Robotica">Robotica</button><button type="button" aria-pressed="false" data-filter="Desktop">Desktop</button><button type="button" aria-pressed="false" data-filter="Web">Web</button><button type="button" aria-pressed="false" data-filter="Terminale">Terminale</button></div>
-  <div class="list">
-  <details class="project" id="ecocentri" data-cat="Web">
-  <summary>
-   <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18m-13 4h8m-8 3h5"/></svg></span>
-   <span class="card-copy"><span class="category">Web</span><strong>Ecocentri</strong><span class="brief">Guida dimostrativa per sapere dove, quando e cosa conferire.</span></span>
-   <span class="toggle" aria-hidden="true"></span>
-  </summary>
-  <div class="body">
-   <p class="stack">Python · Flask · SQLite</p><p>Demo indipendente e non ufficiale per consultare le regole di conferimento dei materiali e trovare il centro del proprio comune.</p><h4>Cosa fa</h4><ul><li>Ricerca per materiale con sinonimi e filtri, schede con cosa si può e non si può conferire.</li><li>Elenco dei centri con indirizzi, orari e stato di apertura.</li><li>Sezione operatore per pubblicare schede e moderare domande.</li></ul><p class="note">Demo non ufficiale, non affiliata al gestore degli ecocentri.</p>
-   <a class="source" href="https://savno-ecocentri.onrender.com/">Apri la demo pubblica<span class="sr">: Ecocentri</span></a>
-  </div>
- </details>
-<details class="project" id="d3-di-yna" data-cat="Robotica">
-  <summary>
-   <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="6" width="16" height="14" rx="5"/><path d="M12 6V3m-4 9h.01m8 0h.01M9 16h6"/></svg></span>
-   <span class="card-copy"><span class="category">Robotica</span><strong>D3 di YNA</strong><span class="brief">Un pannello web per controllare un robot aspirapolvere sulla rete di casa.</span></span>
-   <span class="toggle" aria-hidden="true"></span>
-  </summary>
-  <div class="body">
-   <p class="stack">React · TypeScript · Vite</p><p>Interfaccia per il Neato Botvac D3 Connected, sviluppata a partire dal progetto open source Vacuula. Riunisce in un solo pannello le funzioni quotidiane del robot, da telefono o da PC.</p><h4>Cosa fa</h4><ul><li>Avvio e pausa della pulizia, rientro alla base, cronologia e promemoria di manutenzione.</li><li>Mappa laser della casa con zone di pulizia e linee di esclusione, se supportate dal robot.</li><li>Joystick touch e funzioni audio personalizzate; per queste ultime è richiesta la configurazione audio indicata nel repository.</li></ul><p class="note">Estensione di Vacuula, con crediti e licenza AGPL-3.0 nel repository.</p>
-   <a class="source" href="https://github.com/llllllllIIl/d3-di-yna">Apri il repository su GitHub<span class="sr">: D3 di YNA</span></a>
-  </div>
- </details>
-<details class="project" id="warframe" data-cat="Desktop">
-  <summary>
-   <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M12 17v4m-4 0h8M7 13l3-3 3 2 4-5"/></svg></span>
-   <span class="card-copy"><span class="category">Desktop</span><strong>warframeCB&amp;S</strong><span class="brief">Un’app Windows per leggere e confrontare le offerte su warframe.market.</span></span>
-   <span class="toggle" aria-hidden="true"></span>
-  </summary>
-  <div class="body">
-   <p class="stack">Electron · React · JavaScript</p><p>Uno strumento indipendente per confrontare i prezzi di Warframe. Identifica le offerte sotto il prezzo di riferimento, calcolato dalla mediana delle richieste di altri venditori comparabili, e aiuta a valutare acquisti e vendite manuali.</p><h4>Cosa fa</h4><ul><li>Filtri per sconto e budget, ricerca per oggetto o venditore e lista di osservazione.</li><li>Grafici delle osservazioni locali e salvataggio dei risultati in CSV.</li><li>Modalità demo con dati simulati, senza chiamate alla rete. L’app prepara lo scambio, ma non lo invia automaticamente.</li></ul><p class="note">Progetto indipendente, non affiliato a Digital Extremes o warframe.market.</p>
-   <a class="source" href="https://github.com/llllllllIIl/warframeCBandS">Apri il repository su GitHub<span class="sr">: warframeCB&amp;S</span></a>
-  </div>
- </details>
-<details class="project" id="fieldnotes" data-cat="Web">
-  <summary>
-   <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18m-13 4h8m-8 3h5"/></svg></span>
-   <span class="card-copy"><span class="category">Web</span><strong>Fieldnotes</strong><span class="brief">Un blog riservato agli utenti registrati, con dashboard editoriale.</span></span>
-   <span class="toggle" aria-hidden="true"></span>
-  </summary>
-  <div class="body">
-   <p class="stack">FastAPI · Supabase · HTML/CSS/JS</p><p>Applicazione web che separa la lettura degli articoli dalle funzioni di pubblicazione e moderazione. Il backend è in Python con FastAPI, mentre Supabase gestisce autenticazione, database PostgreSQL e file.</p><h4>Cosa fa</h4><ul><li>I lettori accedono, commentano e aggiungono reazioni agli articoli.</li><li>Gli amministratori pubblicano con immagini di copertina e possono fissare o rimuovere commenti.</li><li>Il frontend usa HTML, CSS e JavaScript senza framework.</li></ul><p class="note">Il codice è pubblico; l’accesso al blog è riservato agli utenti autenticati.</p>
-   <a class="source" href="https://github.com/llllllllIIl/fieldnotes-web-app">Apri il repository su GitHub<span class="sr">: Fieldnotes</span></a>
-  </div>
- </details>
-<details class="project" id="blog-flask" data-cat="Web">
-  <summary>
-   <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18m-13 4h8m-8 3h5"/></svg></span>
-   <span class="card-copy"><span class="category">Web</span><strong>Blog con Flask</strong><span class="brief">Un blog con registrazione e un pannello per scrivere e modificare articoli.</span></span>
-   <span class="toggle" aria-hidden="true"></span>
-  </summary>
-  <div class="body">
-   <p class="stack">Python · Flask · JSON</p><p>Un progetto di pratica basato sulla traccia Personal Blog di roadmap.sh. L’app Flask usa template HTML per le pagine e file JSON per salvare localmente gli articoli.</p><h4>Cosa fa</h4><ul><li>Home con elenco degli articoli e pagina dedicata alla lettura.</li><li>Registrazione e accesso con sessioni Flask.</li><li>Dashboard con creazione e modifica dei contenuti.</li></ul><p class="note">Progetto di esercitazione; il repository contiene il codice sorgente.</p>
-   <a class="source" href="https://github.com/llllllllIIl/blog_con_flask">Apri il repository su GitHub<span class="sr">: Blog con Flask</span></a>
-  </div>
- </details>
-<details class="project" id="indovina-numero" data-cat="Terminale">
-  <summary>
-   <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3m6 0h4"/></svg></span>
-   <span class="card-copy"><span class="category">Terminale</span><strong>Indovina il numero</strong><span class="brief">Un gioco da terminale con tre difficoltà, cronometro e record personale.</span></span>
-   <span class="toggle" aria-hidden="true"></span>
-  </summary>
-  <div class="body">
-   <p class="stack">Python</p><p>Il programma estrae un numero da 1 a 100. A ogni tentativo indica se il numero segreto è più alto o più basso e, a fine partita, consente di ricominciare.</p><h4>Cosa fa</h4><ul><li>Tre livelli con 10, 5 o 3 tentativi.</li><li>Gestione degli input non validi e misurazione del tempo di gioco.</li><li>Record personale durante la sessione, senza usare un database.</li></ul><p class="note">Esercizio ispirato al progetto Number Guessing Game di roadmap.sh.</p>
-   <a class="source" href="https://github.com/llllllllIIl/number-guessing.py-Number-Guessing-Game-roadmapsh-">Apri il repository su GitHub<span class="sr">: Indovina il numero</span></a>
-  </div>
- </details>
-<details class="project" id="tracciatore-spese" data-cat="Terminale">
-  <summary>
-   <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3m6 0h4"/></svg></span>
-   <span class="card-copy"><span class="category">Terminale</span><strong>Tracciatore di spese</strong><span class="brief">Un esercizio da terminale ispirato all’Expense Tracker di roadmap.sh.</span></span>
-   <span class="toggle" aria-hidden="true"></span>
-  </summary>
-  <div class="body">
-   <p class="stack">PowerShell / CMD</p><p>Il progetto nasce come tracciatore di spese in italiano pensato per il terminale di Windows. Il repository pubblico descrive l’idea e rimanda alla traccia originale.</p><h4>Cosa fa</h4><ul><li>La documentazione indica PowerShell e Prompt dei comandi come ambienti d’uso.</li></ul><p class="note">Il repository contiene solo il README: il sorgente non è pubblicato, quindi le funzionalità non sono verificabili.</p>
-   <a class="source" href="https://github.com/llllllllIIl/tracciatore-di-spese-italiano-powershel-o-cmd-6h-">Apri il repository su GitHub<span class="sr">: Tracciatore di spese</span></a>
-  </div>
- </details>
-  </div>
- </section>
- <section id="profilo" class="about" aria-labelledby="titolo-profilo">
-  <div><p class="eyebrow">Esperienza</p><h2 id="titolo-profilo">Dal PCTO ai progetti personali</h2></div>
-  <div><p>Durante il PCTO da Hyperwear Solution a Conegliano ho realizzato mini-progetti in HTML e Python e lavorato su correzioni lato front-end e back-end. Nei progetti personali ho sperimentato interfacce web, API e applicazioni desktop.</p><a class="source" href="https://github.com/llllllllIIl">Vedi il mio profilo GitHub</a></div>
- </section>
+</div>
+
+<main>
+  <section id="progetti" class="projects">
+    <div class="intro scena" data-scena="intro" data-lato="1" data-lampade="148">
+      <div class="intro-grid wrap">
+        <div>
+          <h2>Quattro progetti, aperti</h2>
+          <p>Ogni programma ha una parte che si vede e tre che tengono su tutto. Scorri per aprirli, tocca un pezzo per tirarlo fuori.</p>
+        </div>
+        <div class="posto"></div>
+      </div>
+    </div>
+
+    <article class="progetto scena" id="commessa-pronta" data-scena="progetto" data-lato="-1" data-schermo="img/commessa-pronta.webp" data-lampade="141">
+      <div class="fermo wrap">
+      <div class="posto">
+        <img src="img/commessa-pronta.webp" width="1200" height="750" alt="Commessa Pronta: elenco delle commesse con il semaforo. Una è bloccata, e il programma indica la bolla da controllare." loading="lazy">
+        <button class="toggle" type="button" hidden>Smonta</button>
+      </div>
+      <div class="copy">
+        <h3>Commessa Pronta</h3>
+        <p class="what">Quali lavori possono partire oggi? Per un'officina: confronta le bolle con gli ordini e mette un semaforo su ogni commessa.</p>
+        <ul class="layers">
+          <li><button type="button" data-strato="3" class="k-schermata" aria-pressed="false">Schermata</button><p>Commesse, reparto, bolle, magazzino. Sotto ogni rosso c'è il motivo. Se la merce forse è già arrivata, c'è la bolla da controllare.</p></li>
+          <li><button type="button" data-strato="2" class="k-regole" aria-pressed="false">Regole</button><p>C# e .NET 10. Chi consegna prima prende il materiale prima. Un codice mai visto o una quantità in più aspettano una persona.</p></li>
+          <li><button type="button" data-strato="1" class="k-dati" aria-pressed="false">Dati</button><p>Entity Framework Core e SQLite. La giacenza non è salvata: è la somma dei movimenti, quindi non può contraddirli.</p></li>
+          <li><button type="button" data-strato="0" class="k-controlli" aria-pressed="false">Controlli</button><p>141 test, uno per ogni lampada accesa: 88 sul server, 53 sulle pagine in React e TypeScript.</p></li>
+        </ul>
+        <p class="links"><a href="https://github.com/llllllllIIl/commessa-pronta">Leggi il codice</a></p>
+        <p class="note">Azienda e dati inventati. Scritto con Claude Code: nel README c'è cosa è stato provato e cosa no.</p>
+      </div>
+      </div>
+    </article>
+
+    <article class="progetto scena" id="lettore-bolle" data-scena="progetto" data-lato="1" data-schermo="img/lettore-bolle.webp" data-lampade="367">
+      <div class="fermo wrap">
+      <div class="posto">
+        <img src="img/lettore-bolle.webp" width="1200" height="750" alt="Lettore Bolle: i dati letti accanto al PDF originale, con un avviso perché il totale scritto e la somma delle righe non coincidono." loading="lazy">
+        <button class="toggle" type="button" hidden>Smonta</button>
+      </div>
+      <div class="copy">
+        <h3>Lettore Bolle</h3>
+        <p class="what">Legge la bolla in PDF del fornitore e segnala quello che non torna. Dopo la conferma di una persona la manda a Commessa Pronta.</p>
+        <ul class="layers">
+          <li><button type="button" data-strato="3" class="k-schermata" aria-pressed="false">Schermata</button><p>I dati letti accanto al PDF originale. In questa bolla il totale scritto è 12.718, ma le righe fanno 12.709.</p></li>
+          <li><button type="button" data-strato="2" class="k-regole" aria-pressed="false">Regole</button><p>Python e FastAPI. Ogni valore letto viene ricercato nel documento, e i conti devono tornare.</p></li>
+          <li><button type="button" data-strato="1" class="k-dati" aria-pressed="false">Dati</button><p>SQLite e API. Se Commessa Pronta è spenta la bolla resta in coda, e un doppione viene riconosciuto.</p></li>
+          <li><button type="button" data-strato="0" class="k-controlli" aria-pressed="false">Controlli</button><p>367 test. Su 200 bolle di prova mai viste ne legge giuste 155, la prima versione 4. Delle 45 sbagliate, 36 hanno un avviso.</p></li>
+        </ul>
+        <p class="links"><a href="https://github.com/llllllllIIl/lettore-bolle">Leggi il codice</a></p>
+        <p class="note">Bolle e aziende inventate. Scritto con Claude Code: nel README ci sono tutte le misure.</p>
+      </div>
+      </div>
+    </article>
+
+    <article class="progetto scena" id="ecocentri" data-scena="progetto" data-lato="-1" data-schermo="img/eco-centri.webp" data-lampade="171">
+      <div class="fermo wrap">
+      <div class="posto">
+        <img src="img/eco-centri.webp" width="1200" height="750" alt="Ecocentri: elenco degli ecocentri con indirizzi, orari e ricerca." loading="lazy">
+        <button class="toggle" type="button" hidden>Smonta</button>
+      </div>
+      <div class="copy">
+        <h3>Ecocentri</h3>
+        <p class="what">Dove porto il vecchio frigo, e a che ora aprono? Lavorando in ecocentro ho costruito la guida che risponde a queste domande.</p>
+        <ul class="layers">
+          <li><button type="button" data-strato="3" class="k-schermata" aria-pressed="false">Schermata</button><p>Ricerca mentre scrivi, orari della settimana, «aperto adesso», testo ingrandibile, uso completo da tastiera.</p></li>
+          <li><button type="button" data-strato="2" class="k-regole" aria-pressed="false">Regole</button><p>Python e Flask. La ricerca gestisce accenti e plurali: «lavatrici» trova «lavatrice». Gli operatori pubblicano schede e rispondono alle domande.</p></li>
+          <li><button type="button" data-strato="1" class="k-dati" aria-pressed="false">Dati</button><p>SQLite, 44 comuni con indirizzi e orari. Le foto caricate perdono posizione GPS e dati del telefono.</p></li>
+          <li><button type="button" data-strato="0" class="k-controlli" aria-pressed="false">Controlli</button><p>171 test automatici superati, uno per ogni lampada accesa. Verifica in due passaggi, protezione dei moduli, limite ai tentativi di accesso.</p></li>
+        </ul>
+        <p class="links"><a href="https://savno-ecocentri.onrender.com/">Apri la demo</a> <span>Il server gratuito si risveglia in circa mezzo minuto.</span></p>
+        <p class="note">Demo non ufficiale, non affiliata ad alcun gestore.</p>
+      </div>
+      </div>
+    </article>
+
+    <article class="progetto scena" id="yna-lab" data-scena="progetto" data-lato="1" data-schermo="img/yna-lab.webp" data-lampade="123">
+      <div class="fermo wrap">
+      <div class="posto">
+        <img src="img/yna-lab.webp" width="1200" height="750" alt="YNA Lab: insegna del progetto." loading="lazy">
+        <button class="toggle" type="button" hidden>Smonta</button>
+      </div>
+      <div class="copy">
+        <h3>YNA Lab</h3>
+        <p class="what">Un'app iPhone e un programma Windows che si parlano: dal telefono vedo lo schermo del PC, lo comando e chiedo a Claude di farlo al posto mio.</p>
+        <ul class="layers">
+          <li><button type="button" data-strato="3" class="k-schermata" aria-pressed="false">Schermata</button><p>App in SwiftUI per iOS 26: agenda, sveglie che suonano come una chiamata, schermo del PC sotto le dita.</p></li>
+          <li><button type="button" data-strato="2" class="k-regole" aria-pressed="false">Regole</button><p>Il programma sul PC è in C# e .NET 10, con API e WebSocket documentati in un contratto scritto.</p></li>
+          <li><button type="button" data-strato="1" class="k-dati" aria-pressed="false">Dati</button><p>Immagini dello schermo, audio e stato del computer viaggiano in diretta tra PC e telefono.</p></li>
+          <li><button type="button" data-strato="0" class="k-controlli" aria-pressed="false">Controlli</button><p>Entrano solo telefoni abbinati, dalla rete di casa o da Tailscale. Clic, tastiera, comandi e modifiche ai file chiedono conferma. 123 test nel repository.</p></li>
+        </ul>
+        <p class="links"><a href="https://github.com/llllllllIIl/yna-lab">Leggi il codice</a></p>
+      </div>
+      </div>
+    </article>
+  </section>
+
+  <section class="path altri">
+    <div class="wrap">
+      <h2>Altri progetti</h2>
+      <ul class="lista">
+        <li class="solo">
+          <div><h3>Scritto senza AI</h3><p>Gli esercizi di roadmap.sh li ho fatti da solo, con la documentazione e tanta ricerca. Uno è Indovina il numero: Python, tre difficoltà, tempo e record.</p>
+          <pre><code>if scelta == '1':
+    return 10
+elif scelta == '2':
+    return 5
+elif scelta == '3':
+    return 3
+else:
+    print("Scelta non valida. Riprova.")</code></pre>
+          <a href="https://github.com/llllllllIIl/number-guessing.py-Number-Guessing-Game-roadmapsh-">Codice di Indovina il numero</a></div>
+        </li>
+        <li>
+          <img src="img/d3-desktop.webp" width="1200" height="750" alt="" loading="lazy">
+          <div><h3>D3 di YNA</h3><p>Un robot aspirapolvere comandato dalla rete di casa. Parte da Vacuula, open source: ho aggiunto l'altoparlante, l'avvio con un clic e un ponte su Raspberry Pi Pico.</p><a href="https://github.com/llllllllIIl/d3-di-yna">Codice di D3 di YNA</a></div>
+        </li>
+        <li>
+          <img src="img/warframe.webp" width="1200" height="750" alt="" loading="lazy">
+          <div><h3>warframeCB&amp;S</h3><p>Segnala chi vende sotto prezzo nel mercato di un videogioco, con la mediana di almeno cinque venditori. React, TypeScript, Electron. Schermata con dati simulati.</p><a href="https://github.com/llllllllIIl/warframeCBandS">Codice di warframeCB&amp;S</a></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="percorso" class="path">
+    <div class="wrap path-grid">
+      <div>
+        <h2>Percorso</h2>
+        <dl class="steps">
+          <div><dt>Operatore di ecocentro, ASI Ambiente</dt><dd>Mareno di Piave, da agosto a dicembre 2026. Accoglienza degli utenti e controllo dei conferimenti. Da questo lavoro nasce l'app Ecocentri.</dd></div>
+          <div><dt>Diploma di perito informatico</dt><dd>Vittorio Veneto, 2026.</dd></div>
+        </dl>
+        <h2 class="ai">Lavoro con le AI</h2>
+        <p>Uso Claude Code ogni giorno per scrivere codice, e controllo il risultato con test e prove vere. In YNA Lab ho collegato un assistente al PC: prima di cliccare, scrivere o modificare un file chiede il permesso. Faccio girare anche modelli sul mio computer, senza mandare dati fuori.</p>
+      </div>
+      <div class="targhetta">
+        <h2>Cosa uso, e dove</h2>
+        <table>
+          <thead><tr><th scope="col">Tecnologia</th><th scope="col">Progetto</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">C#, .NET 10</th><td>Commessa Pronta, YNA Lab</td></tr>
+            <tr><th scope="row">Python, Flask, FastAPI</th><td>Lettore Bolle, Ecocentri, <a href="https://github.com/llllllllIIl/fieldnotes-web-app">Fieldnotes</a>, <a href="https://github.com/llllllllIIl/blog-sicuro">Blog Sicuro</a></td></tr>
+            <tr><th scope="row">JavaScript, TypeScript, React</th><td>Commessa Pronta, D3 di YNA, warframeCB&amp;S</td></tr>
+            <tr><th scope="row">SQL: SQLite, PostgreSQL</th><td>Commessa Pronta, Ecocentri, Fieldnotes</td></tr>
+            <tr><th scope="row">Claude Code, MCP, modelli locali</th><td>YNA Lab, sviluppo di ogni giorno</td></tr>
+            <tr><th scope="row">Swift, SwiftUI</th><td>YNA Lab, app iPhone</td></tr>
+            <tr><th scope="row">Test automatici, Git</th><td>Commessa Pronta, Lettore Bolle, Ecocentri, YNA Lab</td></tr>
+            <tr><th scope="row">GitHub Actions</th><td>Commessa Pronta, Lettore Bolle, YNA Lab, warframeCB&amp;S</td></tr>
+            <tr><th scope="row">Hardware</th><td>Assemblaggio e riparazione di PC fissi e portatili</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
 </main>
-<footer class="wrap foot"><span>Ebrima Jobe · Portfolio IT</span><a href="#titolo">Torna all’inizio</a></footer>
+
+<footer id="contatti" class="contact scena" data-scena="contatti" data-lato="1" data-lampade="148">
+  <div class="wrap contact-grid">
+    <div class="contact-copy">
+      <h2>E poi rimonto tutto.</h2>
+      <p>Libero da gennaio 2027 per stage, apprendistato o contratto, tra Conegliano, Treviso e dintorni o da remoto.</p>
+      <div class="actions">
+        <a class="btn solid" href="mailto:ebr83027@gmail.com?subject=Colloquio%20sviluppatore%20junior">Scrivimi</a>
+        <button class="btn line" id="copia" type="button" hidden>Copia l'indirizzo</button>
+        <a class="btn line" href="cv-ebrima-jobe.pdf">Apri il CV</a>
+        <a class="btn line" href="https://github.com/llllllllIIl">GitHub</a>
+      </div>
+      <p id="esito" class="status" role="status"></p>
+    </div>
+    <div class="posto"><img src="img/macchina.webp" width="1000" height="824
+" alt="" loading="lazy"></div>
+  </div>
+</footer>
 </body>
 </html>
